@@ -1,0 +1,32 @@
+.input {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.input label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #5c3317;
+  white-space: nowrap;
+}
+
+.input input {
+  width: 3.5rem;
+  border-radius: 8px;
+  border: 2px solid #e8c9ae;
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.3rem 0.5rem;
+  color: #1a0800;
+  background: #fdf6f0;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  text-align: center;
+  outline: none;
+}
+
+.input input:focus {
+  border-color: #8b3a1e;
+  box-shadow: 0 0 0 3px rgba(139,58,30,0.12);
+  background: #fff;
+}

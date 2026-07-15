@@ -1,0 +1,90 @@
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 0.5rem;
+  border-bottom: 1px solid #f0ddd0;
+  transition: background 0.2s;
+  border-radius: 8px;
+  animation: slideIn 0.25s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-10px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item:hover {
+  background: #fdf6f0;
+}
+
+.cart-item h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  color: #1a0800;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: linear-gradient(135deg, #8b3a1e, #c0855a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.amount {
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 2px solid #e8c9ae;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+  color: #5c3317;
+  background: #fdf6f0;
+}
+
+.actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.cart-item button {
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #8b3a1e;
+  border: 2px solid #e8c9ae;
+  width: 2.2rem;
+  height: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.15s;
+  line-height: 1;
+}
+
+.cart-item button:hover {
+  background: linear-gradient(135deg, #8b3a1e, #c0855a);
+  color: white;
+  border-color: transparent;
+  transform: scale(1.12);
+}
+
+.cart-item button:active {
+  transform: scale(0.96);
+}

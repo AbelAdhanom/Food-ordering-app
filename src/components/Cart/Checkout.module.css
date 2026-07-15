@@ -1,0 +1,115 @@
+.form {
+  margin: 0.5rem 0;
+  animation: fadeUp 0.3s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.control {
+  margin-bottom: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.control label {
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: #5c3317;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.control input {
+  font: inherit;
+  font-size: 0.97rem;
+  padding: 0.5rem 0.85rem;
+  border: 2px solid #e8c9ae;
+  border-radius: 10px;
+  background: #fdf6f0;
+  color: #1a0800;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  width: 100%;
+}
+
+.control input:focus {
+  border-color: #8b3a1e;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(139,58,30,0.12);
+}
+
+.control p {
+  font-size: 0.78rem;
+  color: #b91c1c;
+  margin: 0;
+  padding-left: 0.1rem;
+}
+
+.invalid label {
+  color: #b91c1c;
+}
+
+.invalid input {
+  border-color: #ef4444;
+  background: #fff5f5;
+}
+
+.invalid input:focus {
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.14);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #f0ddd0;
+}
+
+.actions button[type='button'] {
+  font-family: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: 2px solid #c0855a;
+  color: #8b3a1e;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.5rem 1.3rem;
+  border-radius: 30px;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.actions button[type='button']:hover {
+  background: #fdf6f0;
+  transform: translateY(-1px);
+}
+
+.submit {
+  font-family: inherit;
+  cursor: pointer;
+  background: linear-gradient(135deg, #8b3a1e 0%, #c0855a 100%);
+  border: none;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  letter-spacing: 0.03em;
+  box-shadow: 0 4px 14px rgba(139,58,30,0.38);
+  transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+}
+
+.submit:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(139,58,30,0.5);
+}
+
+.submit:active {
+  transform: translateY(0);
+}

@@ -1,0 +1,40 @@
+.form {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.form button {
+  font: inherit;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, #8b3a1e 0%, #c0855a 100%);
+  border: none;
+  color: white;
+  padding: 0.45rem 1.4rem;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+  box-shadow: 0 3px 10px rgba(139,58,30,0.35);
+  transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+  white-space: nowrap;
+}
+
+.form button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(139,58,30,0.45);
+}
+
+.form button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(139,58,30,0.3);
+}
+
+.form p {
+  color: #b91c1c;
+  font-size: 0.8rem;
+  margin: 0;
+}

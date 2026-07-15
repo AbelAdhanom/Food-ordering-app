@@ -1,0 +1,61 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5rem;
+  background: linear-gradient(90deg, #1a0800 0%, #6b1f00 50%, #8b3a1e 100%);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.5);
+  z-index: 10;
+  border-bottom: 2px solid rgba(192,133,90,0.4);
+}
+
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin: 0;
+  background: linear-gradient(90deg, #fff 0%, #e8c9ae 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.main-image {
+  width: 100%;
+  height: 32rem;
+  margin-top: 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.main-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(26,8,0,0.05) 0%,
+    rgba(26,8,0,0.5) 100%
+  );
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  filter: saturate(1.15) brightness(0.92);
+  transition: transform 8s ease;
+}
+
+.main-image img:hover {
+  transform: scale(1.04);
+}

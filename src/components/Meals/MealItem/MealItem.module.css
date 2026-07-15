@@ -1,0 +1,43 @@
+.meal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 1.5rem;
+  border-bottom: 1px solid #f0e0d0;
+  transition: background 0.2s, transform 0.15s;
+  cursor: default;
+}
+
+.meal:last-child {
+  border-bottom: none;
+}
+
+.meal:hover {
+  background: linear-gradient(90deg, #fdf6f0 0%, #fff8f4 100%);
+  transform: translateX(4px);
+}
+
+.meal h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+  color: #1a0800;
+}
+
+.description {
+  font-style: italic;
+  color: #8a6a5a;
+  font-size: 0.88rem;
+  margin: 0 0 0.3rem;
+}
+
+.price {
+  font-weight: 700;
+  color: #8b3a1e;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #8b3a1e, #c0855a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
