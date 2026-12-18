@@ -181,9 +181,9 @@ Food_Order_AB/
   ```json
   {
     "user": {
-      "name": "John Doe",
+      "name": "Abel Adhanom",
       "street": "123 Main St",
-      "city": "Addis Ababa",
+      "city": "Mekelle",
       "postalCode": "1000"
     },
     "orderdItems": [
